@@ -7,3 +7,5 @@ La Belle Lucie is a solitaire (card-playing) game, which sometimes goes by the n
 3. The idea that the same program could run on multiple platforms was attractive (Thinking MS Windows, [Linux](https://www.kernel.org/), [IOS](https://www.apple.com/ios/), and maybe even on [Android](https://www.android.com/)).
 
 So far, so good, so I'm releasing the program to the world.
+
+The instructions for operating the program are [here](UsingLaBelleLucie).
