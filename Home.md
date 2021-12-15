@@ -9,3 +9,4 @@ La Belle Lucie is a solitaire (card-playing) game, which sometimes goes by the n
 So far, so good, so I'm releasing the program to the world.
 
 The instructions for operating the program are [here](UsingLaBelleLucie).
+Ramblings about potential future features and other observations are [here](FutureFeatures).
