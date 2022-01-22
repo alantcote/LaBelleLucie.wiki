@@ -1,3 +1,4 @@
+* Do a pre-release. The program is quite usable.
 * It would be nice to support some of the other [variants of La Belle Lucie](https://en.wikipedia.org/wiki/La_Belle_Lucie#Variations).
 * Animation of card moves would be nice.
 * An auto-play mechanism would be good, where it only makes plays to the foundations.
