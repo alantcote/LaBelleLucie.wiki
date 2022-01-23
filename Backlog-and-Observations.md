@@ -1,4 +1,17 @@
-* It would be nice to support some of the other [variants of La Belle Lucie](https://en.wikipedia.org/wiki/La_Belle_Lucie#Variations).
+* Ubiquitous test cases.
+* Undoable reshuffle.
+* Should be some notification when user hits meaningless keystroke.
+* One source file per Node type.
+* Restart game command.
+* Save and resume games.
+* Potential preferences:
+    * Card size.
+    * Trefoil rule (aces begin game on foundations).
+    * Tableau stacking by alternating colors.
+    * Allow draw only when both reshuffles have been used.
+    * Deck design.
+    * Table background color.
+    * Automatic hinting integrated with loss detection.
 * Animation of card moves would be nice.
 * An auto-play mechanism would be good, where it only makes plays to the foundations.
 * [DONE] It would be nice if the reshuffle silhouette at the lower right part of the game had a more sensible appearance. Right now, it looks like an empty foundation pile.
