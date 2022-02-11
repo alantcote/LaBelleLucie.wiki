@@ -1,6 +1,7 @@
 * Ubiquitous test cases.
 * Undoable reshuffle.
 * Should be some notification when user hits meaningless keystroke.
+* Moving cards by drag and drop should be implemented.
 * One source file per Node type.
 * Restart game command.
 * Save and resume games.
